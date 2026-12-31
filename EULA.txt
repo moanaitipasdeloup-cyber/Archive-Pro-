@@ -1,0 +1,18 @@
+ARCHIVE++ END USER LICENSE AGREEMENT (EULA)
+Last Updated: 2026
+
+1. LICENSE GRANT
+Archive++ is provided free of charge for personal and commercial use.
+It runs 100% locally. No account, server, or telemetry is used.
+
+2. NO WARRANTY
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND.
+
+3. LIMITATION OF LIABILITY
+IN NO EVENT SHALL THE AUTHORS BE LIABLE FOR ANY CLAIM OR DAMAGES.
+
+4. SECURITY & LOCAL DATA
+Your password is stored locally as a salted hash. No files leave your device.
+
+5. ACCEPTANCE
+By clicking "I Agree" and installing Archive++, you accept these terms.
